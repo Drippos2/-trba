@@ -25,15 +25,15 @@ export default function Navigation() {
   const buttonContent = {
     sk: {
       text: "Overiť dostupnosť",
-      url: "https://booking.previo.cz/stay/index/step-2/?hotId=41403&currency=EUR&lang=sk&redirectType=iframe&PHPSESSID=1bjsr5lq8rasqn6vqjrj236ed8&stayId=65505&singleStay=1"
+      url: "https://booking.previo.cz/index/step-1/?hotId=41403&currency=EUR&lang=sk&redirectType=iframe&PHPSESSID=j0c5hdoetph3gn8mhq795pmbim"
     },
     en: {
       text: "Check availability",
-      url: "https://booking.previo.cz/stay/index/step-2/?hotId=41403&currency=EUR&lang=en&redirectType=iframe&PHPSESSID=1bjsr5lq8rasqn6vqjrj236ed8&stayId=65505&singleStay=1"
+      url: "https://booking.previo.cz/index/step-1/?hotId=41403&currency=EUR&lang=sk&redirectType=iframe&PHPSESSID=j0c5hdoetph3gn8mhq795pmbim"
     },
     de: {
       text: "Verfügbarkeit prüfen",
-      url: "https://booking.previo.cz/stay/index/step-2/?hotId=41403&currency=EUR&lang=de&redirectType=iframe&PHPSESSID=1bjsr5lq8rasqn6vqjrj236ed8&stayId=65505&singleStay=1"
+      url: "https://booking.previo.cz/index/step-1/?hotId=41403&currency=EUR&lang=sk&redirectType=iframe&PHPSESSID=j0c5hdoetph3gn8mhq795pmbim"
     }
   };
 
