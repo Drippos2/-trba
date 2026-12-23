@@ -4,7 +4,7 @@ import { useLang } from "@/contexts/LangContext";
 export default function Hero() {
   const { lang } = useLang();
 
-  // Kompletné lokalizované texty pre slovenskú, anglickú a nemeckú mutáciu
+// Kompletné lokalizované texty pre slovenskú, anglickú a nemeckú mutáciu
   const content = {
     sk: {
       overline: "POKOJNÉ UBYTOVANIE VO VYSOKÝCH TATRÁCH",
@@ -15,6 +15,7 @@ export default function Hero() {
       priceFrom: "od",
       priceUnit: "/ noc",
       bookingUrl:"https://booking.previo.app/stay/index/step-1/?hotId=41403&currency=EUR&lang=sk&redirectType=iframe&PHPSESSID=tbgcff8m7n1huccs2jrlm1dirj"
+    },
     en: {
       overline: "PEACEFUL ACCOMMODATION IN THE HIGH TATRAS",
       titlePre: "Wellness stay",
