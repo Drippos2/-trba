@@ -14,8 +14,7 @@ export default function Hero() {
       btnBook: "Overiť dostupnosť",
       priceFrom: "od",
       priceUnit: "/ noc",
-      bookingUrl: "https://booking.previo.cz/stay/index/step-2/?hotId=41403&currency=EUR&lang=sk&redirectType=iframe&PHPSESSID=1bjsr5lq8rasqn6vqjrj236ed8&stayId=65505&singleStay=1"
-    },
+      bookingUrl:"https://booking.previo.app/stay/index/step-1/?hotId=41403&currency=EUR&lang=sk&redirectType=iframe&PHPSESSID=tbgcff8m7n1huccs2jrlm1dirj"
     en: {
       overline: "PEACEFUL ACCOMMODATION IN THE HIGH TATRAS",
       titlePre: "Wellness stay",
@@ -24,7 +23,7 @@ export default function Hero() {
       btnBook: "Check availability",
       priceFrom: "from",
       priceUnit: "/ night",
-      bookingUrl: "https://booking.previo.cz/stay/index/step-2/?hotId=41403&currency=EUR&lang=sk&redirectType=iframe&PHPSESSID=1bjsr5lq8rasqn6vqjrj236ed8&stayId=65505&singleStay=1"
+      bookingUrl: "https://booking.previo.app/stay/index/step-1/?hotId=41403&currency=EUR&lang=sk&redirectType=iframe&PHPSESSID=tbgcff8m7n1huccs2jrlm1dirj"
     },
     de: {
       overline: "RUHIGE UNTERKUNFT IN DER HOHEN TATRA",
@@ -34,7 +33,7 @@ export default function Hero() {
       btnBook: "Verfügbarkeit prüfen",
       priceFrom: "ab",
       priceUnit: "/ Nacht",
-      bookingUrl: "https://booking.previo.cz/stay/index/step-2/?hotId=41403&currency=EUR&lang=sk&redirectType=iframe&PHPSESSID=1bjsr5lq8rasqn6vqjrj236ed8&stayId=65505&singleStay=1"
+      bookingUrl: "https://booking.previo.app/stay/index/step-1/?hotId=41403&currency=EUR&lang=sk&redirectType=iframe&PHPSESSID=tbgcff8m7n1huccs2jrlm1dirj"
     }
   };
 
